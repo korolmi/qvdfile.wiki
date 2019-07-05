@@ -6,9 +6,9 @@ Pages below contain brief description of QVD file structure and reflects the opi
 
 Contents:
 
-* [[overall QVD file structure|Overall Structure]]
-* [[metadata section|MetaData]]
-* [[symbol table structure|Symbols]]
-* [[rows table structure|Rows]]
+* [[overall QVD file structure|1.Overall Structure]]
+* [[metadata section|2.MetaData]]
+* [[symbol table structure|3.Symbols]]
+* [[rows table structure|4.Rows]]
 
 Russian version of these materials are available [habr.com](https://habr.com/ru/company/alfastrah/blog/454302/).
