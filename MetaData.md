@@ -1,0 +1,3 @@
+# QVD file MetaData
+
+XML
