@@ -1,0 +1,1 @@
+Overall QVD file structure
