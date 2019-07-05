@@ -1,0 +1,3 @@
+# Symbol table structure
+
+symbols
