@@ -10,3 +10,5 @@ Contents:
 * [[metadata section|MetaData]]
 * [[symbol table structure|Symbols]]
 * [[rows table structure|Rows]]
+
+Russian version of these materials are available [habr.com](https://habr.com/ru/company/alfastrah/blog/454302/).
