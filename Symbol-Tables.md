@@ -1,0 +1,1 @@
+Description of symbol tables
