@@ -11,4 +11,4 @@ Contents:
 * [[symbol table structure|3.Symbols]]
 * [[rows table structure|4.Rows]]
 
-Russian version of these materials are available [habr.com](https://habr.com/ru/company/alfastrah/blog/454302/).
+Russian version of these materials are available at [habr.com](https://habr.com/ru/company/alfastrah/blog/454302/).
